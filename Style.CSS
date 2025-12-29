@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Tahoma, Arial;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #0A2540;
+}
+
+/* العنوان */
+header {
+    background-color: #0A2540;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* القسم التعريفي */
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+}
+
+.image-right img {
+    width: 220px;
+    border-radius: 15px;
+}
+
+.text-left {
+    max-width: 400px;
+}
+
+.text-left h2 {
+    color: #4DA3FF;
+    margin-bottom: 10px;
+}
+
+/* المشروع */
+.project {
+    text-align: center;
+    padding: 40px;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #4DA3FF;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0A2540;
+}
+
+/* الفوتر */
+footer {
+    background-color: #0A2540;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.social a {
+    color: #4DA3FF;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social a:hover {
+    color: white;
+}
